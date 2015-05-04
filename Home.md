@@ -29,12 +29,12 @@ There's an alternative that solves this for you - MbCache!
 
 
 1.  Write your business logic. No need to mess this up with cache logic.
-    ```
+```
     public SomeType Calculate()
     {
       return someExpansiveOperation();  
     }
-    ```
+```
 2. Tell MbCache at start up what methods to cache (preferably together with your favorite ioc container).
     ```
     var builder = new CacheBuilder(new LinFuProxyFactory());
