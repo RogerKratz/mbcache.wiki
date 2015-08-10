@@ -14,4 +14,4 @@ cacheBuilder.For<MyService>()
 ```
 
 **Note**
-This also affects [invalidation](Invalidate.md).
+This also affects [invalidation](Invalidate).
