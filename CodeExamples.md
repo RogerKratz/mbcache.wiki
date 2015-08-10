@@ -36,4 +36,4 @@ Assert.AreEqual(result, result2_2);
 ```
 
 
-For more examples, have a look at this projects [unit tests](http://code.google.com/p/mbcache/source/browse/#hg%2FMbCacheTest%2FLogic%253Fstate%253Dclosed)
+For more examples, have a look at this projects [unit tests](https://github.com/RogerKratz/mbcache/tree/master/MbCacheTest)
