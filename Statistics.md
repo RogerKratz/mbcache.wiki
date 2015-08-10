@@ -1,10 +1,10 @@
 # Introduction #
 
-Bundled with MbCache comes one implementation of a [IEventListener](IEventListener), the [StatisticsEventListener](http://code.google.com/p/mbcache/source/browse/MbCache/Core/Events/StatisticsEventListener.cs).
+Bundled with MbCache comes one implementation of a [IEventListener](IEventListener), the [StatisticsEventListener](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Core/Events/StatisticsEventListener.cs).
 
 ## Usage ##
 
-To use the [StatisticsEventListener](http://code.google.com/p/mbcache/source/browse/MbCache/Core/Events/StatisticsEventListener.cs), pass an instance to the `CacheBuilder` and keep a reference to this object.
+To use the [StatisticsEventListener](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Core/Events/StatisticsEventListener.cs), pass an instance to the `CacheBuilder` and keep a reference to this object.
 
 ```
 var statEventListener = new StatisticsEventListener();
