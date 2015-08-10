@@ -1,7 +1,7 @@
 # Introduction #
 
 To get MbCache to work properly you need to
-  * inject an [IProxyFactory](ProxyFactory.md)
+  * inject an [IProxyFactory](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/IProxyFactory.cs)
   * configure MbCache (preferable at start up or similar)
 
 # Example #
