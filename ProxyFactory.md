@@ -2,7 +2,7 @@
 
 MbCache uses an underlying proxy framework to create proxy objects. Two implementations are included in this package, `MbCache.ProxyImpl.Castle` and `MbCache.ProxyImpl.LinFu`.
 
-You can also do your own implementation for your proxy framework by implement [IProxyFactory](http://code.google.com/p/mbcache/source/browse/MbCache/Configuration/IProxyFactory.cs). [Contributions](Contribution.md) are welcome!
+You can also do your own implementation for your proxy framework by implement [IProxyFactory](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/IProxyFactory.cs). [Contributions](Contribution) are welcome!
 
 
 # Details #
