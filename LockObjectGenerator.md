@@ -6,9 +6,9 @@ A drawback with using an `ILockObjectGenerator` is that every actual cache miss,
 
 # Details #
 
-CacheBuilder has a method, `SetLockObjectGenerator`, accepting an [ILockObjectGenerator](http://code.google.com/p/mbcache/source/browse/MbCache/Configuration/ILockObjectGenerator.cs) as argument. This interface's responsibility is to return a lock instance based on the cache key.
+CacheBuilder has a method, `SetLockObjectGenerator`, accepting an [ILockObjectGenerator](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ILockObjectGenerator.cs) as argument. This interface's responsibility is to return a lock instance based on the cache key.
 
-One implementation of [ILockObjectGenerator](http://code.google.com/p/mbcache/source/browse/MbCache/Configuration/ILockObjectGenerator.cs) is bundled with MbCache - `FixedNumberOfLockObjects`. It holds a defined number of lock objects internally and tries its best to spread these among different cache keys (the same cache key will always return the same lock object).
+One implementation of [ILockObjectGenerator](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ILockObjectGenerator.cs) is bundled with MbCache - `FixedNumberOfLockObjects`. It holds a defined number of lock objects internally and tries its best to spread these among different cache keys (the same cache key will always return the same lock object).
 
 
 
