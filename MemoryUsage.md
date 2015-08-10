@@ -5,7 +5,7 @@ If you have a lot of cache entries, the cache keys created by MbCache may take l
 
 ## Details ##
 
-The most low level way to control how cache keys are created, is to create your own [ICacheKey](CacheKeys.md) from scratch. That might be overkill though, an easier way that probably is good enough, is to control how a cache key should be created for a certain type.
+The most low level way to control how cache keys are created, is to create your own [ICacheKey](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ICacheKey.cs) from scratch. That might be overkill though, an easier way that probably is good enough, is to control how a cache key should be created for a certain type.
 
 By default, the cache key uses the component's full type name. However, you can easily override this behavior.
 ```
