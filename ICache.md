@@ -1,6 +1,6 @@
 # Introduction #
 
-MbCache itself does not contain any cache logic. Instead it offers an interface, [ICache](http://code.google.com/p/mbcache/source/browse/MbCache/Configuration/ICache.cs), that works as an intermediate object between MbCache and the cache framework.
+MbCache itself does not contain any cache logic. Instead it offers an interface, [ICache](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ICache.cs), that works as an intermediate object between MbCache and the cache framework.
 Bundled with MbCache follows one implementation of this interface, `InMemoryCache`, that uses `System.Runtime.Caching.MemoryCache`. This ICache implementation will be used by default but can be overriden (see below).
 
 
