@@ -1,6 +1,6 @@
 # Introduction #
 
-Bundled with MbCache comes one implementation of a [IEventListener](IEventListener.md), the [StatisticsEventListener](http://code.google.com/p/mbcache/source/browse/MbCache/Core/Events/StatisticsEventListener.cs).
+Bundled with MbCache comes one implementation of a [IEventListener](IEventListener), the [StatisticsEventListener](http://code.google.com/p/mbcache/source/browse/MbCache/Core/Events/StatisticsEventListener.cs).
 
 ## Usage ##
 
