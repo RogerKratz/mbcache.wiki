@@ -1,6 +1,6 @@
 # CacheKeys #
 
-ICacheKey is used to build a cache key based on method input.
+[ICacheKey](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ICacheKey.cs) is used to build a cache key based on method input.
 
 
 ## Primitive parameter values ##
