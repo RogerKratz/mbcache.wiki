@@ -1,6 +1,6 @@
 # Introduction #
 
-To get MbCache to work properly you need to
+To get MbCache to work properly, at minimum you need to
   * inject an [IProxyFactory](ProxyFactory)
   * configure MbCache (preferable at start up or similar)
 
