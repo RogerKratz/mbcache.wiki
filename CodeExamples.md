@@ -6,7 +6,7 @@ To get MbCache to work properly, at minimum you need to
 
 # Example #
 
-  1. Configure what to cache, in this case ClassToCache.CachedMethod() and Foo.Bar().
+* Configure what to cache, in this case ClassToCache.CachedMethod() and Foo.Bar().
 ```
 var builder = new CacheBuilder(new LinFuProxyFactory());
 builder
@@ -17,16 +17,16 @@ builder
     .CacheMethod(c => c.Bar())
     .As<IFoo>();
 ```
-  2. Build IMbCacheFactory once. Keep a reference to this factory instance.
+* Build IMbCacheFactory once. Keep a reference to this factory instance.
 ```
 factory = builder.BuildFactory();
 ```
-  3. Get your objects from MbCache later in your code
+* Get your objects from MbCache later in your code
 ```
 var objectUsingMbCache = factory.Create<IClassToCache>();
 var objectUsingMbCache2 = factory.Create<IClassToCache>();
 ```
-  4. Use your object
+* Use your object
 ```
 var result = objectUsingMbCache.CachedMethod();
 var result2_1 = objectUsingMbCache2.CachedMethod();
