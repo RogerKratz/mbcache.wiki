@@ -5,7 +5,7 @@
 
 ## Primitive parameter values ##
 
-If you only cache methods with primitive parameter types (or rather - objects that get unique `ToString()` result based on its value(s)), you can safely use `MbCache.DefaultImpl.ToStringCacheKey`.
+If you only cache methods with primitive parameter types (or rather - objects that get unique `ToString()` result based on its value(s)), you can safely use the default `MbCache.DefaultImpl.ToStringCacheKey`.
 
 
 ## Entity parameter values ##
