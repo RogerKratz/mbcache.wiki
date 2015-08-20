@@ -21,7 +21,7 @@ If you want to cache `Foo<int>.Bar(int)`, configure MbCache like this
 ```
 var builder = new CacheBuilder(...);
 builder.For<Foo<int>>()
-  .CacheMethod(m => m.Bar(0))
+  .CacheMethod(m => m.Bar(anyInt))
   .AsImplemented(); 
 ```
 
