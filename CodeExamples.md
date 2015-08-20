@@ -17,16 +17,16 @@ builder
     .CacheMethod(c => c.Bar())
     .As<IFoo>();
 ```
-  1. Build IMbCacheFactory once. Keep a reference to this factory instance.
+  2. Build IMbCacheFactory once. Keep a reference to this factory instance.
 ```
 factory = builder.BuildFactory();
 ```
-  1. Get your objects from MbCache later in your code
+  3. Get your objects from MbCache later in your code
 ```
 var objectUsingMbCache = factory.Create<IClassToCache>();
 var objectUsingMbCache2 = factory.Create<IClassToCache>();
 ```
-  1. Use your object
+  4. Use your object
 ```
 var result = objectUsingMbCache.CachedMethod();
 var result2_1 = objectUsingMbCache2.CachedMethod();
