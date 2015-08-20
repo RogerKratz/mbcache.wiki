@@ -40,4 +40,4 @@ To get MbCache to work properly, at minimum you need to
    ```
 
 
-For more examples, have a look at this projects [unit tests](https://github.com/RogerKratz/mbcache/tree/master/MbCacheTest)
+For more examples, have a look at this projects [unit tests](https://github.com/RogerKratz/mbcache/tree/master/MbCacheTest/Logic)
