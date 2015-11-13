@@ -6,9 +6,12 @@ Here's an example using log4net.
 
 	public class MbCacheLog4NetListener : IEventListener
 	{
-		private const string putMessage = "Adding cache value {0} for {1} (key: {2})";
-		private const string deleteMessage = "Removing cache entries for {0} (key starts with: {1})";
-		private const string cacheHitLogMessage = "Cache hit for {0} (key: {1})";
+		private const string putMessage = 
+                   "Adding cache value {0} for {1} (key: {2})";
+		private const string deleteMessage = 
+                   "Removing cache entries for {0} (key starts with: {1})";
+		private const string cacheHitLogMessage = 
+                   "Cache hit for {0} (key: {1})";
 
 		private static readonly ILog log = LogManager.GetLogger("Teleopti.MbCache");
 
@@ -16,7 +19,9 @@ Here's an example using log4net.
 		{
 			if (log.IsDebugEnabled)
 			{
-				log.DebugFormat(cacheHitLogMessage, cachedItem.EventInformation.MethodName(), cachedItem.EventInformation.CacheKey);
+				log.DebugFormat(cacheHitLogMessage, 
+                         cachedItem.EventInformation.MethodName(),
+                         cachedItem.EventInformation.CacheKey);
 			}
 		}
 
@@ -24,7 +29,9 @@ Here's an example using log4net.
 		{
 			if (log.IsDebugEnabled)
 			{
-				log.DebugFormat(deleteMessage, cachedItem.EventInformation.MethodName(), cachedItem.EventInformation.CacheKey);
+				log.DebugFormat(deleteMessage, 
+                         cachedItem.EventInformation.MethodName(), 
+                         cachedItem.EventInformation.CacheKey);
 			}
 		}
 
@@ -32,7 +39,10 @@ Here's an example using log4net.
 		{
 			if (log.IsDebugEnabled)
 			{
-				log.DebugFormat(putMessage, cachedItem.CachedValue, cachedItem.EventInformation.MethodName(), cachedItem.EventInformation.CacheKey);
+				log.DebugFormat(putMessage, 
+                         cachedItem.CachedValue, 
+                         cachedItem.EventInformation.MethodName(),
+                         cachedItem.EventInformation.CacheKey);
 			}
 		}
 
