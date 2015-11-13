@@ -21,4 +21,6 @@ cacheBuidler
 
 One obvious usage of the interface is getting statistics out of MbCache. A statistics event listener is bundled with MbCache, the [StatisticsEventListener](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Core/Events/StatisticsEventListener.cs).
 
+This interface could also be used if you want to log events. An example if log4net logging can be found [here](Logging).
+
 Another example where this interface could be useful is if some cache entries should be invalidated when some other event occurs.
