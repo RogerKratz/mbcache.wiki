@@ -5,7 +5,7 @@ You can create your own [event listener](IEventListener) for logging.
 Here's an example using log4net.
 
 {{{
-public class MbCacheLog4NetListener : IEventListener
+   public class MbCacheLog4NetListener : IEventListener
 	{
 		private const string putMessage = "Adding cache value {0} for {1} (key: {2})";
 		private const string deleteMessage = "Removing cache entries for {0} (key starts with: {1})";
