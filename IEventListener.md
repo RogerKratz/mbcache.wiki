@@ -1,6 +1,6 @@
 # Introduction #
 
-MbCache offers an interface, [IEventListener](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Core/Events/IEventListener.cs), giving the user information when a cache item has been fetched, added or removed.
+MbCache offers an interface, [IEventListener](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Core/Events/IEventListener.cs), giving the user information when a cache item has been fetched, added or removed. Also, this interface's Warning method will be called when MbCache finds it appropiate.
 
 
 ## Details ##
