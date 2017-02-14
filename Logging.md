@@ -13,7 +13,7 @@ Here's an example using log4net.
 		private const string cacheHitLogMessage = 
                    "Cache hit for {0} (key: {1})";
 
-		private static readonly ILog log = LogManager.GetLogger("Teleopti.MbCache");
+		private static readonly ILog log = LogManager.GetLogger("MbCache");
 
 		public void OnCacheHit(CachedItem cachedItem)
 		{
