@@ -2,5 +2,5 @@
 
 MbCache is relying on some excellent third party frameworks.
 
-  * For proxying, implementations using [Castle Dynamic proxy](http://www.castleproject.org/dynamicproxy/index.html) and [LinFu](http://code.google.com/p/linfu/) are made
+  * For proxying, implementations using [Castle Dynamic proxy](http://www.castleproject.org/dynamicproxy/index.html) and [LinFu](http://code.google.com/p/linfu/) are available.
   * [NUnit](http://nunit.org) and [SharpTestEx](http://sharptestex.codeplex.com) are used for unit testing.
