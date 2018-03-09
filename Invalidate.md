@@ -50,4 +50,4 @@ If you want to invalidate an entry for a specific method with specific parameter
 
 # See also #
 
-MbCache supports caching by instance or by type. Have a look at [PerInstance].
+MbCache supports caching by instance or by type. Have a look at [PerInstance](PerInstance).
