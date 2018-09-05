@@ -11,7 +11,7 @@ The [ICache](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configura
 
 ## Inject to CacheBuilder ##
 
-If you want to use your own implementation of ICache, pass it to `CacheBuilder` like this
+If you want to use your own implementation of [ICache](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ICache.cs), pass it to `CacheBuilder` like this
 ```
 var builder = new CacheBuilder(...);
 builder.SetCache(yourImpl);
