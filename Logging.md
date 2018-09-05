@@ -20,8 +20,8 @@ Here's an example using log4net.
 			if (log.IsDebugEnabled)
 			{
 				log.DebugFormat(cacheHitLogMessage, 
-                         cachedItem.EventInformation.MethodName(),
-                         cachedItem.EventInformation.CacheKey);
+                                     cachedItem.EventInformation.MethodName(),
+                                     cachedItem.EventInformation.CacheKey);
 			}
 		}
 
@@ -30,8 +30,8 @@ Here's an example using log4net.
 			if (log.IsDebugEnabled)
 			{
 				log.DebugFormat(deleteMessage, 
-                         cachedItem.EventInformation.MethodName(), 
-                         cachedItem.EventInformation.CacheKey);
+                                     cachedItem.EventInformation.MethodName(), 
+                                     cachedItem.EventInformation.CacheKey);
 			}
 		}
 
@@ -39,10 +39,10 @@ Here's an example using log4net.
 		{
 			if (log.IsDebugEnabled)
 			{
-			 log.DebugFormat(putMessage, 
-                         cachedItem.CachedValue, 
-                         cachedItem.EventInformation.MethodName(),
-                         cachedItem.EventInformation.CacheKey);
+			       log.DebugFormat(putMessage, 
+                                    cachedItem.CachedValue, 
+                                    cachedItem.EventInformation.MethodName(),
+                                    cachedItem.EventInformation.CacheKey);
 			}
 		}
 	}
