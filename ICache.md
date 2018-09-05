@@ -6,7 +6,7 @@ Bundled with MbCache follows one implementation of this interface, `InMemoryCach
 
 ## Details ##
 
-The ICache is used internally by MbCache. It contains methods to Get, Put or Delete from the cache.
+The [ICache](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ICache.cs) is used internally by MbCache. It contains methods to Get, Put or Delete from the cache.
 
 
 ## Inject to CacheBuilder ##
