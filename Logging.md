@@ -45,9 +45,4 @@ Here's an example using log4net.
                          cachedItem.EventInformation.CacheKey);
 			}
 		}
-
-		public void Warning(string warnMessage)
-		{
-			log.Warn(warnMessage);
-		}
 	}
