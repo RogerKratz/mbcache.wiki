@@ -11,12 +11,12 @@ To get MbCache to work properly, at minimum you need to
    ```
    var builder = new CacheBuilder(new LinFuProxyFactory());
    builder
-      .For<ClassToCache>()
-      .CacheMethod(c => c.CachedMethod())
-      .As<IClassToCache>();
-   .For<Foo>()
-      .CacheMethod(c => c.Bar())
-      .As<IFoo>();
+    .For<ClassToCache>()
+     .CacheMethod(c => c.CachedMethod())
+     .As<IClassToCache>()
+    .For<Foo>()
+     .CacheMethod(c => c.Bar())
+     .As<IFoo>();
    ```
 1. Build IMbCacheFactory once. Keep a reference to this factory instance.
 
