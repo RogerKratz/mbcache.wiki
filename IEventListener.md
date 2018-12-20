@@ -5,7 +5,7 @@ MbCache offers an interface, [IEventListener](https://github.com/RogerKratz/mbca
 
 ## Details ##
 
-The events fire **after** the respective action has happened. The events all contains a [CachedItem](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Core/CachedItem.cs) holding information of the cached method, the argument values and cached value itself.
+The events fire **after** the respective action has happened. The events all contains a [CachedItem](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Core/CachedItem.cs) holding information of the cached method and cached value itself.
 
 ### Usage ###
 
