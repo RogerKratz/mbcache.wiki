@@ -25,8 +25,3 @@ var totalNumberOfCacheHits = statEventListener.CacheHits;
 ```
 var totalNumberOfCacheMisses = statEventListener.CacheMisses;
 ```
-
-
-## Note ##
-
-You cannot use `StatisticEventListener` if you need to serialize/deserialize your `IMbCacheFactory`.
