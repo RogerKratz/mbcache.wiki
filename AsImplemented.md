@@ -11,7 +11,7 @@ We recommend you to let MbCache create your proxies out of an interface. Remembe
 
 Illegal - will throw
 ```
-var builder = new CacheBuilder(...)
+var builder = new CacheBuilder()
   .For<MyComponent>()
   .CacheMethod(m => m.Something())
   .As<IMyComponent>();
