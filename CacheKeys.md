@@ -70,6 +70,6 @@ In the case above, cached methods accepting an IEntity as argument won't be cach
 
 If you want to use your own implementation of ICacheKey, pass it to `CacheBuilder` like this
 ```
-var builder = new CacheBuilder(...);
+var builder = new CacheBuilder();
 builder.SetCacheKey(yourImpl);
 ```
