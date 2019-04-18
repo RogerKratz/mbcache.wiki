@@ -8,7 +8,7 @@ To use the [StatisticsEventListener](https://github.com/RogerKratz/mbcache/blob/
 
 ```
 var statEventListener = new StatisticsEventListener();
-var cacheBuilder = new CacheBuilder(...);
+var cacheBuilder = new CacheBuilder();
 [...configuration of caching components...]
 cacheBuilder.AddEventListener(statEventListener);
 ```
