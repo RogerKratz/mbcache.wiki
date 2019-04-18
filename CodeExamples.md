@@ -9,7 +9,7 @@ To get MbCache to work properly, at minimum you need to
 1. Configure what to cache, in this case ClassToCache.CachedMethod() and Foo.Bar().
 
    ```
-   var builder = new CacheBuilder(new LinFuProxyFactory());
+   var builder = new CacheBuilder();
    builder
     .For<ClassToCache>()
      .CacheMethod(c => c.CachedMethod())
