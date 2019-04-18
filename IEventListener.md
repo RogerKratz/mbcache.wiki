@@ -11,7 +11,7 @@ The events fire **after** the respective action has happened. The events all con
 
 To use this interface, pass in an implementation to the CacheBuilder like this
 ```
-var cacheBuilder = new CacheBuilder(...);
+var cacheBuilder = new CacheBuilder();
 cacheBuidler
   .For<MyCachingComponent>()
     .CacheMethod(c => c.MyMethod(null, null))
