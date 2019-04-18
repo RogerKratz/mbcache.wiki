@@ -13,6 +13,6 @@ The [ICache](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configura
 
 If you want to use your own implementation of [ICache](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/ICache.cs), pass it to `CacheBuilder` like this
 ```
-var builder = new CacheBuilder(...);
+var builder = new CacheBuilder();
 builder.SetCache(yourImpl);
 ```
