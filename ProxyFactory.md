@@ -1,6 +1,6 @@
 # Introduction #
 
-MbCache uses an underlying proxy framework to create proxy objects. Two implementations are included in this package, `MbCache.ProxyImpl.Castle` and `MbCache.ProxyImpl.LinFu`.
+MbCache uses an underlying proxy framework to create proxy objects. Three implementations are included in this package, `MbCache.Logic.Proxy.ProxyFactory` (used by default), `MbCache.ProxyImpl.Castle` and `MbCache.ProxyImpl.LinFu`.
 
 You can also do your own implementation for your proxy framework by implement [IProxyFactory](https://github.com/RogerKratz/mbcache/blob/master/MbCache/Configuration/IProxyFactory.cs). [Contributions](Contribution) are welcome!
 
@@ -14,4 +14,4 @@ If you eg want to use Castle's DynamicProxy as your proxy framework, do
 var builder = new CacheBuilder(new CastleProxyFactory());
 ```
 
-Note! In distributed nuget package only `LinFuProxyFactory` is bundled.
+Note! In distributed nuget package only `LinFuProxyFactory` and default 'ProxyFactory' is bundled.
