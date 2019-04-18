@@ -19,7 +19,7 @@ public class Foo<T>
 
 If you want to cache `Foo<int>.Bar(int)`, configure MbCache like this
 ```
-var builder = new CacheBuilder(...);
+var builder = new CacheBuilder();
 builder.For<Foo<int>>()
   .CacheMethod(m => m.Bar(anyInt))
   .AsImplemented(); 
@@ -42,7 +42,7 @@ public class Foo
 
 If you want to cache Foo.Bar<Person, Order>(Person, Order), configure MbCache like this
 ```
-var builder = new CacheBuilder(...);
+var builder = new CacheBuilder();
 builder.For<Foo>()
   .CacheMethod(m => m.Bar(anyPersonInstance, anyOrderInstance))
   .AsImplemented(); 
