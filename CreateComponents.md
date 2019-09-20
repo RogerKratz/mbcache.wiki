@@ -9,7 +9,7 @@ If you want to use MbCache as a simple factory to get components that cache cert
 
 ```
 IMbCacheFactory factory = ...;
-var myComponent = factory.Create<IMyComponent>;
+var myComponent = factory.Create<IMyComponent>();
 ```
 
 ## Let a component not aware of MbCache start cache configured methods ##
