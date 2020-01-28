@@ -5,7 +5,7 @@ MbCache uses an underlying proxy framework to create proxy objects. Two implemen
 
 # Details #
 
-If you eg want to use your own implementation, do
+If you want to use your own implementation, do
 ```
 var builder = new CacheBuilder()
    .SetProxyFactory(new MyProxyFactory());
